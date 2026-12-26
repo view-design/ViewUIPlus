@@ -6,7 +6,7 @@ const lang = {
         select: {
             placeholder: 'Seç',
             noMatch: 'Eşleşen veri yok',
-            loading: 'yükleme'
+            loading: 'Yükleniyor'
         },
         table: {
             noDataText: 'Veri Yok',
@@ -14,13 +14,13 @@ const lang = {
             confirmFilter: 'Onayla',
             resetFilter: 'Sıfırla',
             clearFilter: 'Hepsi',
-            sumText: 'Sum'
+            sumText: 'Toplam'
         },
         datepicker: {
             selectDate: 'Tarih seç',
             selectTime: 'Zaman seç',
             startTime: 'Başlangıç',
-            endTime: 'Bitişe',
+            endTime: 'Bitiş',
             clear: 'Temizle',
             ok: 'Tamam',
             datePanelLabel: '[mmmm] [yyyy]',
@@ -58,7 +58,7 @@ const lang = {
                 m7: 'Tem',
                 m8: 'Ağu',
                 m9: 'Eyl',
-                m10: 'Ekm',
+                m10: 'Eki',
                 m11: 'Kas',
                 m12: 'Ara'
             }
@@ -106,6 +106,14 @@ const lang = {
         },
         tree: {
             emptyText: 'Veri Yok'
+        },
+        image: {
+            zoomIn: 'Yakınlaştır',
+            zoomOut: 'Uzaklaştır',
+            rotateLeft: 'Sola döndür',
+            rotateRight: 'Sağa döndür',
+            fail: 'yüklenemedi',
+            preview: 'önizleme'
         }
     }
 };
